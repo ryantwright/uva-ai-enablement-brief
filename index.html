@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A working brief for UVA and OpenAI collaborators on January workshops, research enablement, and programs for students, faculty, and staff.">
+  <meta name="theme-color" content="#191f34">
+  <title>UVA AI Enablement Planning Brief</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@400;500;600;650;700;750&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./brief.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="masthead" id="top">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="#top">UVA <span>AI Enablement</span></a>
+      <a class="feedback" href="mailto:ryan.wright@virginia.edu?subject=UVA%20AI%20Enablement%20Feedback">
+        <span>Feedback</span> ryan.wright@virginia.edu
+      </a>
+    </div>
+  </header>
+  <nav class="section-nav" aria-label="Brief sections">
+    <div class="shell nav-inner">
+      <a href="#openai-requests">OpenAI requests</a>
+      <a href="#uva-offerings">UVA offerings</a>
+      <a href="#january-workshops">January workshops</a>
+      <a href="#pathways">Pathways</a>
+      <a href="#research">Research enablement</a>
+      <a href="#student-pay">Student interns</a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="brief-title">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">Working draft <span></span> January–Spring 2027</p>
+          <h1 id="brief-title">AI Enablement<br>Planning Brief</h1>
+          <p class="hero-description">A shared plan for UVA and OpenAI collaborators, covering January training, research enablement, and spring programs.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#openai-requests">Review OpenAI requests</a>
+            <a class="button button-secondary" href="#uva-offerings">See UVA offerings</a>
+          </div>
+        </div>
+        <aside class="milestones" aria-labelledby="milestones-title">
+          <h2 id="milestones-title">January at a glance</h2>
+          <a class="milestone" href="#january-workshops">
+            <span class="date-block"><span>JAN</span><strong>11–15</strong></span>
+            <span><strong>Five Days in January</strong><small>Faculty and staff workshops</small></span>
+          </a>
+          <a class="milestone milestone-priority" href="#ai-launch">
+            <span class="date-block"><span>JAN</span><strong>22–23</strong></span>
+            <span><strong>AI Launch</strong><small>OpenAI expert requested for a 60-minute workshop on Friday, Jan. 22</small></span>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section shell" id="openai-requests" aria-labelledby="requests-title">
+      <div class="section-intro">
+        <h2 id="requests-title">Requests for OpenAI</h2>
+        <p>Review the requested contribution, timing, and decision for each activity.</p>
+      </div>
+      <div class="filter-bar" hidden>
+        <div class="filters" role="group" aria-label="Filter OpenAI requests">
+          <button type="button" data-filter="all" aria-pressed="true">All requests</button>
+          <button type="button" data-filter="january" aria-pressed="false">January workshops</button>
+          <button type="button" data-filter="research" aria-pressed="false">Research</button>
+          <button type="button" data-filter="materials" aria-pressed="false">Pathways and materials</button>
+          <button type="button" data-filter="spring" aria-pressed="false">Spring programs</button>
+        </div>
+        <p class="request-count" role="status"></p>
+      </div>
+
+      <div class="request-board">
+        <div class="request-labels" aria-hidden="true"><span>Activity</span><span>OpenAI request</span><span>Timing</span><span>Status</span></div>
+        <article class="request request-priority" id="ask-ai-launch" data-category="research">
+          <h3><a href="#ai-launch">AI Launch bioscience</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-person">Person</strong> An OpenAI model expert in Charlottesville to lead a 60-minute, hands-on workshop on ChatGPT tools and Rosalind. UVA has five facilitators and engineering support.</p>
+          </div>
+          <p class="timing"><time datetime="2027-01-22">Fri., Jan. 22</time></p>
+          <p><span class="status status-confirm">Confirm expert</span></p>
+        </article>
+        <article class="request" id="ask-101" data-category="january">
+          <h3><a href="#chatgpt-101">ChatGPT 101</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-materials">Materials</strong> Slides, learning objectives, or an outline that UVA instructors can adapt for ChatGPT 101.</p>
+            <p><strong class="ask-kind ask-person">Person</strong> An OpenAI specialist for Q&amp;A at both UVA-led offerings, noon and 1:30 p.m. ET.</p>
+          </div>
+          <p class="timing"><time datetime="2027-01-12">Tue., Jan. 12</time></p>
+          <p><span class="status status-confirm">Confirm Q&amp;A</span></p>
+        </article>
+        <article class="request" id="ask-201" data-category="january">
+          <h3><a href="#chatgpt-201">ChatGPT 201</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-materials">Materials</strong> Slides, learning objectives, or an outline on research workflows, Codex, the API, or MCP.</p>
+            <p><strong class="ask-kind ask-person">Person</strong> An OpenAI specialist for Q&amp;A at both UVA-led offerings, noon and 1:30 p.m. ET.</p>
+          </div>
+          <p class="timing"><time datetime="2027-01-13">Wed., Jan. 13</time></p>
+          <p><span class="status status-confirm">Confirm Q&amp;A</span></p>
+        </article>
+        <article class="request" id="ask-teaching" data-category="january">
+          <h3><a href="#teaching-workshop">Teaching with ChatGPT</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-materials">Materials</strong> Slides, learning objectives, or an outline that UVA can adapt for a faculty workshop.</p>
+            <p><strong class="ask-kind ask-person">Person</strong> An OpenAI specialist for live Q&amp;A. UVA’s Center for Teaching Excellence leads the discussion.</p>
+          </div>
+          <p class="timing"><time datetime="2027-01-14">Thu., Jan. 14</time></p>
+          <p><span class="status status-confirm">Confirm Q&amp;A</span></p>
+        </article>
+        <article class="request" id="ask-pathways" data-category="materials">
+          <h3><a href="#pathways">Academy pathways</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-person">Person</strong> An Academy reviewer to validate UVA’s proposed course links, difficulty, sequence, and starting points for learners who miss the live workshops.</p>
+          </div>
+          <p class="timing">Before January follow-up</p>
+          <p><span class="status status-review">Review only</span></p>
+        </article>
+        <article class="request" id="ask-upcoming" data-category="materials">
+          <h3><a href="#upcoming-classes">Follow-up classes</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-materials">Materials</strong> Slides, learning objectives, or outlines for ChatGPT for Finance, the College Educator plugin, and Learning Dots.</p>
+          </div>
+          <p class="timing">Dates to be set</p>
+          <p><span class="status status-review">Share materials</span></p>
+        </article>
+        <article class="request" id="ask-rosalind" data-category="research">
+          <h3><a href="#rosalind">ChatGPT Rosalind</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-person">Person</strong> A Rosalind specialist to help lead a follow-up session after AI Launch.</p>
+            <p><strong class="ask-kind ask-materials">Materials</strong> A worked example using published papers, with steps for checking claims against the sources.</p>
+          </div>
+          <p class="timing">After AI Launch</p>
+          <p><span class="status status-scope">Scope session</span></p>
+        </article>
+        <article class="request" id="ask-research-follow-up" data-category="research">
+          <h3><a href="#research-clinic">Research clinic and pilot review</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-person">Person</strong> A research specialist to co-lead a virtual clinic and give feedback on lab pilot ideas.</p>
+            <p><strong class="ask-kind ask-materials">Materials</strong> A clinic exercise UVA can reuse with research teams across disciplines.</p>
+          </div>
+          <p class="timing">Timing to agree</p>
+          <p><span class="status status-scope">Scope support</span></p>
+        </article>
+        <article class="request" id="ask-student-guides" data-category="spring">
+          <h3><a href="#students">Student AI Guides</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-person">Person</strong> A coach to help Guides rehearse a peer workshop and support student organizations during a build session or showcase.</p>
+            <p><strong class="ask-kind ask-materials">Materials</strong> A peer workshop exercise that Student AI Guides can reuse.</p>
+          </div>
+          <p class="timing">Spring 2027</p>
+          <p><span class="status status-scope">Scope support</span></p>
+        </article>
+        <article class="request" id="ask-student-pay" data-category="spring">
+          <h3><a href="#student-pay">Paid student AI projects</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-person">Person</strong> An OpenAI education contact to discuss funding options and share what has worked on other campuses.</p>
+            <p><strong class="ask-kind ask-materials">Materials</strong> Examples of paid student roles, training plans, or pilot budgets UVA can use for planning.</p>
+          </div>
+          <p class="timing">Spring 2027</p>
+          <p><span class="status status-scope">Explore options</span></p>
+        </article>
+        <article class="request" id="ask-faculty-guides" data-category="spring">
+          <h3><a href="#faculty">Faculty AI Guides</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-person">Person</strong> A co-lead for the first assignment workshop with UVA’s Center for Teaching Excellence and a follow-up Q&amp;A after Guides have taught it.</p>
+            <p><strong class="ask-kind ask-materials">Materials</strong> Facilitator notes the Guides can adapt for their departments.</p>
+          </div>
+          <p class="timing">Spring 2027</p>
+          <p><span class="status status-scope">Scope support</span></p>
+        </article>
+        <article class="request" id="ask-staff-guides" data-category="spring">
+          <h3><a href="#staff">Staff AI Guides</a></h3>
+          <div class="request-copy">
+            <p><strong class="ask-kind ask-person">Person</strong> A coach for the Staff AI Guides pilot and Q&amp;A at the first staff webinar.</p>
+            <p><strong class="ask-kind ask-materials">Materials</strong> A webinar outline the Guides can reuse across units.</p>
+          </div>
+          <p class="timing">Spring 2027</p>
+          <p><span class="status status-scope">Scope support</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section band" id="uva-offerings" aria-labelledby="offerings-title">
+      <div class="shell">
+        <div class="section-intro">
+          <h2 id="offerings-title">What UVA is offering</h2>
+          <p>January workshops, self-paced learning, and proposed spring programs by audience.</p>
+        </div>
+        <div class="offering-grid">
+          <article class="offering" id="students">
+            <h3>Students</h3>
+            <p class="offering-note">Proposed for spring</p>
+            <dl>
+              <dt>Student AI Guides</dt>
+              <dd>Peer workshops on study tasks such as turning class notes into practice questions and checking answers against the notes.</dd>
+              <dt>AI for Organizations</dt>
+              <dd>Club officers bring a recurring task, build a workflow with a Guide, and share what worked at an existing campus showcase or hackathon.</dd>
+              <dt>Paid AI projects for UVA teams</dt>
+              <dd><a href="#student-pay">Explore a paid pilot</a> for students who help UVA departments, administrative teams, and student organizations with practical AI projects.</dd>
+            </dl>
+            <a class="text-link" href="#ask-student-guides">See OpenAI support requested</a>
+          </article>
+          <article class="offering" id="faculty">
+            <h3>Faculty</h3>
+            <p class="offering-note">January training and spring follow-up</p>
+            <dl>
+              <dt>Workshops and pathways</dt>
+              <dd>Join <a href="#january-workshops">Five Days in January</a>, start with Explorer, or choose the Practitioner track in <a href="#track-research">research</a> or <a href="#track-educators">teaching</a>.</dd>
+              <dt>Research enablement</dt>
+              <dd><a href="#research">AI Launch and Rosalind</a> connect hands-on bioscience practice with follow-up support for labs and other researchers.</dd>
+              <dt>Faculty AI Guides</dt>
+              <dd>In the proposed spring workshop, Guides try AI on an assignment, revise the instructions, and take the exercise back to their departments.</dd>
+            </dl>
+            <a class="text-link" href="#ask-faculty-guides">See OpenAI support requested</a>
+          </article>
+          <article class="offering" id="staff">
+            <h3>Staff</h3>
+            <p class="offering-note">January training and spring pilot</p>
+            <dl>
+              <dt>Workshops and pathways</dt>
+              <dd>Join <a href="#january-workshops">Five Days in January</a>, start with Explorer, or choose the <a href="#track-staff">operations track</a> to apply AI to recurring work.</dd>
+              <dt>Staff AI Guides</dt>
+              <dd>The proposed pilot brings staff together to test workflows using sample materials. Guides share what they learned in a staff webinar and a reusable checklist.</dd>
+            </dl>
+            <a class="text-link" href="#ask-staff-guides">See OpenAI support requested</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="january-workshops" aria-labelledby="workshops-title">
+      <div class="section-intro">
+        <h2 id="workshops-title">Five Days in January</h2>
+        <p>January 11–15, 2027 · Faculty and staff</p>
+      </div>
+      <p class="schedule-note">Monday through Thursday, choose noon–1 p.m. in person or 1:30–2:30 p.m. on Zoom. All times are Eastern.</p>
+      <ol class="schedule">
+        <li><time datetime="2027-01-11">Mon., Jan. 11</time><div><h3>Account setup office hours</h3><p>Drop in to meet your school’s AI Guide.</p></div></li>
+        <li id="chatgpt-101"><time datetime="2027-01-12">Tue., Jan. 12</time><div><h3>ChatGPT 101</h3><p>Bring a question from your own work. Try a prompt, ask a follow-up, and check the result.</p></div></li>
+        <li id="chatgpt-201"><time datetime="2027-01-13">Wed., Jan. 13</time><div><h3>ChatGPT 201</h3><p>Explore research uses of ChatGPT and get an introduction to Codex, the API, and how MCP connects AI tools to other software.</p></div></li>
+        <li id="teaching-workshop"><time datetime="2027-01-14">Thu., Jan. 14</time><div><h3>Teaching with ChatGPT</h3><p>See how ChatGPT responds to an assignment and decide what students should practice and where they may use AI.</p></div></li>
+        <li><time datetime="2027-01-15">Fri., Jan. 15</time><div><h3>AI in teaching and learning Q&amp;A</h3><p>In person from noon–1:30 p.m. The Center for Teaching Excellence plans a discussion with Faculty AI Guides. Bring a question or an assignment.</p></div></li>
+      </ol>
+
+      <div class="upcoming" id="upcoming-classes">
+        <h3>Follow-up classes in planning</h3>
+        <ul>
+          <li><strong>ChatGPT for Finance</strong> to explore finance and reporting tasks.</li>
+          <li><strong>College Educator plugin</strong> to develop course materials from an existing assignment or lesson.</li>
+          <li><strong>Learning Dots</strong> to try an AI assistant for personal planning.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section band" id="pathways" aria-labelledby="pathways-title">
+      <div class="shell">
+        <div class="section-intro">
+          <h2 id="pathways-title">Learning pathways</h2>
+          <p>Choose a pathway or register for individual workshops. UVA plans to email optional practice and Academy links after the live sessions.</p>
+        </div>
+        <div class="pathway-grid">
+          <article class="pathway">
+            <h3>Explorer <span>Beginning</span></h3>
+            <p>One sequence for faculty, staff, and educators. After live ChatGPT 101, take these two courses in order. If you miss 101, start with the same first course.</p>
+            <ol class="course-list">
+              <li><a href="https://academy.openai.com/public/courses/ai-foundations-dnq5w">AI Foundations</a><span class="duration">60–75 min</span><p>Practice writing prompts, adding context, and checking answers on a task you already do.</p></li>
+              <li><a href="https://academy.openai.com/public/courses/applied-ai-foundations-szsmv">Applied AI Foundations</a><span class="duration">75–90 min</span><p>Turn that task into a repeatable workflow with a clear review step.</p></li>
+            </ol>
+          </article>
+          <article class="pathway">
+            <h3>Practitioner <span>Intermediate</span></h3>
+            <p>Choose a track after live 101 and 201, or use its first course as your self-paced starting point if you miss 201. If you’re new to ChatGPT and miss 101, take AI Foundations first. Skip any course you’ve already taken.</p>
+            <div class="track-list">
+              <details id="track-research">
+                <summary>Faculty · research</summary>
+                <p>Start with <a href="https://academy.openai.com/public/courses/applied-ai-foundations-szsmv">Applied AI Foundations</a> (75–90 min). Use the <a href="https://academy.openai.com/public/clubs/work-users-ynjqu/resources/deep-research">Deep research guide</a> and <a href="https://academy.openai.com/en/public/clubs/higher-education-05x4z/resources/resources-chatgpt-for-faculty-session-2026-05-12">faculty examples</a> to scope a search and check citations. Add <a href="https://academy.openai.com/public/courses/get-started-with-codex-jkhsq">Get Started with Codex</a> (80 min) if you work with research code.</p>
+              </details>
+              <details id="track-staff">
+                <summary>Staff · operations</summary>
+                <p>Start with <a href="https://academy.openai.com/public/courses/applied-ai-foundations-szsmv">Applied AI Foundations</a> (75–90 min). Try <a href="https://academy.openai.com/public/clubs/higher-education-05x4z/blogs/turn-files-into-decision-ready-insight-2026-05-19">the guide to reviewing reports</a>. Add <a href="https://academy.openai.com/public/courses/agents-and-workflows-y0qoc">Agents and Workflows</a> (75–90 min) for a recurring task with clear review steps.</p>
+              </details>
+              <details id="track-educators">
+                <summary>Educators · teaching</summary>
+                <p>Start with <a href="https://academy.openai.com/public/courses/ai-for-educators-lc8j1">AI for Educators</a> (45 min). Use the <a href="https://academy.openai.com/public/clubs/higher-education-05x4z/blogs/plan-more-engaging-class-sessions-with-chatgpt-2026-05-19">class-session planning guide</a> to design an activity and check it against a learning objective. Add <a href="https://academy.openai.com/public/courses/applied-ai-foundations-szsmv">Applied AI Foundations</a> (75–90 min) to repeat the process.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="research" aria-labelledby="research-title">
+      <div class="section-intro">
+        <h2 id="research-title">Research enablement</h2>
+        <p>Start with bioscience labs, then offer follow-up for researchers across disciplines.</p>
+      </div>
+      <div class="research-grid">
+        <article class="launch" id="ai-launch">
+          <p class="eyebrow">January 22–23, 2027 · Charlottesville</p>
+          <h3>AI Launch Workshop</h3>
+          <dl>
+            <dt>Friday, January 22</dt>
+            <dd>Ask an OpenAI model expert to lead a 60-minute workshop on using ChatGPT tools and Rosalind. Include a live walkthrough, a hands-on example based on a task labs already do, and time for questions.</dd>
+            <dt>Saturday, January 23</dt>
+            <dd>Each lab works with UVA’s five facilitators and engineering support to outline one pilot it could test.</dd>
+          </dl>
+          <a class="text-link" href="#ask-ai-launch">See the January 22 workshop request</a>
+        </article>
+        <div class="research-follow-up">
+          <article id="rosalind">
+            <p class="eyebrow">Proposed follow-up</p>
+            <h3>ChatGPT Rosalind</h3>
+            <p>Build on the AI Launch workshop with a worked bioscience example that researchers can try on their own using published papers.</p>
+          </article>
+          <article id="research-clinic">
+            <p class="eyebrow">Proposed follow-up</p>
+            <h3>Research clinic and pilot review</h3>
+            <p>Offer a virtual clinic on research tasks across disciplines and a separate feedback session for labs developing pilot ideas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section shell" id="student-pay" aria-labelledby="student-pay-title">
+      <div class="section-intro">
+        <h2 id="student-pay-title">Student interns</h2>
+        <p>Proposed spring pilot. Pay students to work alongside UVA departments, administrative teams, and student organizations. Teams bring a real task, such as drafting a recurring report or preparing an event handoff. Students help build a workflow the team can use again. They could also offer drop-in help or lead peer workshops.</p>
+      </div>
+      <div class="student-pay-grid">
+        <article class="offering">
+          <h3>Questions for OpenAI</h3>
+          <ul class="question-list">
+            <li>Have you supported paid student AI guides or ambassadors elsewhere? Could you share examples of their duties, training, and time commitments?</li>
+            <li>Could OpenAI contribute funding for a small UVA pilot or point us to an existing program that could support it?</li>
+            <li>Who could work with UVA to define the program and train the students before they begin?</li>
+          </ul>
+          <a class="text-link" href="#ask-student-pay">See the person and materials requested</a>
+        </article>
+        <article class="offering">
+          <h3>Decisions for UVA</h3>
+          <ul class="question-list">
+            <li>What work would we pay students to do: office hours, peer workshops, support for student organizations, or a project with a department?</li>
+            <li>How many students and hours would we fund for a first pilot? Would we use hourly student jobs or stipends?</li>
+            <li>Which UVA unit would fund, hire, and supervise the students? How would we recruit across schools?</li>
+            <li>What results would justify continuing the pilot, such as workshops delivered, people helped, or workflows others reused?</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <p><strong>UVA AI Enablement Planning Brief</strong><br>Working draft for UVA and OpenAI collaborators</p>
+      <a href="mailto:ryan.wright@virginia.edu?subject=UVA%20AI%20Enablement%20Feedback">Email Ryan with feedback</a>
+    </div>
+  </footer>
+</body>
+</html>
